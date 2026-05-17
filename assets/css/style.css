@@ -1,0 +1,257 @@
+/* Maktab Darul Farooqiya - Custom Styles */
+
+:root {
+    --primary-color: #2c7a7b;
+    --secondary-color: #38a169;
+    --accent-color: #d69e2e;
+    --light-bg: #f7fafc;
+    --dark-text: #2d3748;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--light-bg);
+    color: var(--dark-text);
+}
+
+/* Login Page Styles */
+.login-page {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.login-card {
+    border: none;
+    border-radius: 15px;
+    background: white;
+}
+
+.madrasa-title {
+    font-family: 'Traditional Arabic', serif;
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.madrasa-name {
+    font-size: 1.5rem;
+    color: var(--dark-text);
+    margin-bottom: 0.5rem;
+}
+
+/* Dashboard Styles */
+.sidebar {
+    background: linear-gradient(180deg, #2c7a7b 0%, #234e52 100%);
+    min-height: 100vh;
+    color: white;
+}
+
+.sidebar .nav-link {
+    color: rgba(255, 255, 255, 0.8);
+    padding: 12px 20px;
+    margin: 5px 10px;
+    border-radius: 8px;
+    transition: all 0.3s;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    background-color: rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+    width: 20px;
+}
+
+.main-content {
+    padding: 20px;
+}
+
+/* Card Styles */
+.stat-card {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card .stat-icon {
+    font-size: 2.5rem;
+    opacity: 0.8;
+}
+
+.stat-card .stat-value {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 0;
+}
+
+.stat-card .stat-label {
+    color: #718096;
+    font-size: 0.9rem;
+}
+
+/* Table Styles */
+.table-custom {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.table-custom thead {
+    background-color: var(--primary-color);
+    color: white;
+}
+
+.table-custom th {
+    padding: 15px;
+    font-weight: 600;
+}
+
+.table-custom td {
+    padding: 12px 15px;
+    vertical-align: middle;
+}
+
+.table-custom tbody tr:hover {
+    background-color: #f7fafc;
+}
+
+/* Form Styles */
+.form-card {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    padding: 25px;
+}
+
+.form-label {
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(44, 122, 123, 0.25);
+}
+
+/* Button Styles */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+    background-color: #234e52;
+    border-color: #234e52;
+}
+
+.btn-success {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+}
+
+.btn-success:hover {
+    background-color: #2f855a;
+    border-color: #2f855a;
+}
+
+/* Status Badges */
+.badge-present {
+    background-color: #38a169;
+}
+
+.badge-absent {
+    background-color: #e53e3e;
+}
+
+.badge-leave {
+    background-color: #d69e2e;
+}
+
+.badge-active {
+    background-color: #38a169;
+}
+
+.badge-inactive {
+    background-color: #e53e3e;
+}
+
+/* Attendance Radio Buttons */
+.attendance-radio input[type="radio"] {
+    display: none;
+}
+
+.attendance-radio label {
+    padding: 8px 15px;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: all 0.3s;
+}
+
+.attendance-radio input[type="radio"]:checked + label.present {
+    background-color: #38a169;
+    color: white;
+    border-color: #38a169;
+}
+
+.attendance-radio input[type="radio"]:checked + label.absent {
+    background-color: #e53e3e;
+    color: white;
+    border-color: #e53e3e;
+}
+
+.attendance-radio input[type="radio"]:checked + label.leave {
+    background-color: #d69e2e;
+    color: white;
+    border-color: #d69e2e;
+}
+
+/* WhatsApp Button */
+.btn-whatsapp {
+    background-color: #25d366;
+    border-color: #25d366;
+    color: white;
+}
+
+.btn-whatsapp:hover {
+    background-color: #128c7e;
+    border-color: #128c7e;
+    color: white;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        min-height: auto;
+    }
+    
+    .stat-card .stat-value {
+        font-size: 1.5rem;
+    }
+    
+    .madrasa-title {
+        font-size: 1.8rem;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .sidebar,
+    .btn,
+    .no-print {
+        display: none !important;
+    }
+    
+    .main-content {
+        padding: 0;
+    }
+}
